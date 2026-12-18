@@ -1,0 +1,318 @@
+[
+  {
+    "case_id": "ANSWERABLE-001",
+    "category": "answerable",
+    "question": "What are the important facts in this document? Context preview: VPN and Laptop Support Guide Employees working remotely must connect to the university VPN before accessing internal sys",
+    "expected_answer": "VPN and Laptop Support Guide\nEmployees working remotely must connect to the university VPN before accessing internal systems.\nThe VPN client is called CampusSecure VPN.\nFor laptop hardware problems, employees should submit a support ticket with the asset number and a description of the issue.\nThe IT Service Desk support hours are Monday to Friday, 08:00 to 18:00.",
+    "expected_facts": [
+      "VPN",
+      "and",
+      "Laptop",
+      "Support",
+      "Guide",
+      "Employees",
+      "working",
+      "remotely"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\it_support_guide.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "ANSWERABLE-002",
+    "category": "answerable",
+    "question": "Can you summarize this document? Context preview: Password Reset Policy University employees can reset their password through the self-service portal. The employee must v",
+    "expected_answer": "Password Reset Policy\nUniversity employees can reset their password through the self-service portal.\nThe employee must verify their identity using their registered university email address.\nIf self-service reset fails, the employee should contact the IT Service Desk.\nPassword changes may take up to 10 minutes to synchronize across university systems.",
+    "expected_facts": [
+      "Password",
+      "Reset",
+      "Policy",
+      "University",
+      "employees",
+      "can",
+      "reset",
+      "their"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\password_policy.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "ANSWERABLE-003",
+    "category": "answerable",
+    "question": "Which details should a staff member know from this document? Context preview: VPN and Laptop Support Guide Employees working remotely must connect to the university VPN before accessing internal sys",
+    "expected_answer": "VPN and Laptop Support Guide\nEmployees working remotely must connect to the university VPN before accessing internal systems.\nThe VPN client is called CampusSecure VPN.\nFor laptop hardware problems, employees should submit a support ticket with the asset number and a description of the issue.\nThe IT Service Desk support hours are Monday to Friday, 08:00 to 18:00.",
+    "expected_facts": [
+      "VPN",
+      "and",
+      "Laptop",
+      "Support",
+      "Guide",
+      "Employees",
+      "working",
+      "remotely"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\it_support_guide.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "ANSWERABLE-004",
+    "category": "answerable",
+    "question": "What does the document say about this topic? Context preview: Password Reset Policy University employees can reset their password through the self-service portal. The employee must v",
+    "expected_answer": "Password Reset Policy\nUniversity employees can reset their password through the self-service portal.\nThe employee must verify their identity using their registered university email address.\nIf self-service reset fails, the employee should contact the IT Service Desk.\nPassword changes may take up to 10 minutes to synchronize across university systems.",
+    "expected_facts": [
+      "Password",
+      "Reset",
+      "Policy",
+      "University",
+      "employees",
+      "can",
+      "reset",
+      "their"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\password_policy.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "ANSWERABLE-005",
+    "category": "answerable",
+    "question": "What information can be confirmed from the provided document? Context preview: VPN and Laptop Support Guide Employees working remotely must connect to the university VPN before accessing internal sys",
+    "expected_answer": "VPN and Laptop Support Guide\nEmployees working remotely must connect to the university VPN before accessing internal systems.\nThe VPN client is called CampusSecure VPN.\nFor laptop hardware problems, employees should submit a support ticket with the asset number and a description of the issue.\nThe IT Service Desk support hours are Monday to Friday, 08:00 to 18:00.",
+    "expected_facts": [
+      "VPN",
+      "and",
+      "Laptop",
+      "Support",
+      "Guide",
+      "Employees",
+      "working",
+      "remotely"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\it_support_guide.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "ANSWERABLE-006",
+    "category": "answerable",
+    "question": "What is the relevant policy or catalogue information here? Context preview: Password Reset Policy University employees can reset their password through the self-service portal. The employee must v",
+    "expected_answer": "Password Reset Policy\nUniversity employees can reset their password through the self-service portal.\nThe employee must verify their identity using their registered university email address.\nIf self-service reset fails, the employee should contact the IT Service Desk.\nPassword changes may take up to 10 minutes to synchronize across university systems.",
+    "expected_facts": [
+      "Password",
+      "Reset",
+      "Policy",
+      "University",
+      "employees",
+      "can",
+      "reset",
+      "their"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\password_policy.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "ANSWERABLE-007",
+    "category": "answerable",
+    "question": "Which facts are explicitly mentioned in this document? Context preview: VPN and Laptop Support Guide Employees working remotely must connect to the university VPN before accessing internal sys",
+    "expected_answer": "VPN and Laptop Support Guide\nEmployees working remotely must connect to the university VPN before accessing internal systems.\nThe VPN client is called CampusSecure VPN.\nFor laptop hardware problems, employees should submit a support ticket with the asset number and a description of the issue.\nThe IT Service Desk support hours are Monday to Friday, 08:00 to 18:00.",
+    "expected_facts": [
+      "VPN",
+      "and",
+      "Laptop",
+      "Support",
+      "Guide",
+      "Employees",
+      "working",
+      "remotely"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\it_support_guide.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "ANSWERABLE-008",
+    "category": "answerable",
+    "question": "What information is provided in this document? Context preview: Password Reset Policy University employees can reset their password through the self-service portal. The employee must v",
+    "expected_answer": "Password Reset Policy\nUniversity employees can reset their password through the self-service portal.\nThe employee must verify their identity using their registered university email address.\nIf self-service reset fails, the employee should contact the IT Service Desk.\nPassword changes may take up to 10 minutes to synchronize across university systems.",
+    "expected_facts": [
+      "Password",
+      "Reset",
+      "Policy",
+      "University",
+      "employees",
+      "can",
+      "reset",
+      "their"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\password_policy.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "ANSWERABLE-009",
+    "category": "answerable",
+    "question": "What are the important facts in this document? Context preview: VPN and Laptop Support Guide Employees working remotely must connect to the university VPN before accessing internal sys",
+    "expected_answer": "VPN and Laptop Support Guide\nEmployees working remotely must connect to the university VPN before accessing internal systems.\nThe VPN client is called CampusSecure VPN.\nFor laptop hardware problems, employees should submit a support ticket with the asset number and a description of the issue.\nThe IT Service Desk support hours are Monday to Friday, 08:00 to 18:00.",
+    "expected_facts": [
+      "VPN",
+      "and",
+      "Laptop",
+      "Support",
+      "Guide",
+      "Employees",
+      "working",
+      "remotely"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\it_support_guide.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "ANSWERABLE-010",
+    "category": "answerable",
+    "question": "Can you summarize this document? Context preview: Password Reset Policy University employees can reset their password through the self-service portal. The employee must v",
+    "expected_answer": "Password Reset Policy\nUniversity employees can reset their password through the self-service portal.\nThe employee must verify their identity using their registered university email address.\nIf self-service reset fails, the employee should contact the IT Service Desk.\nPassword changes may take up to 10 minutes to synchronize across university systems.",
+    "expected_facts": [
+      "Password",
+      "Reset",
+      "Policy",
+      "University",
+      "employees",
+      "can",
+      "reset",
+      "their"
+    ],
+    "expected_sources": [
+      "data\\demo_it\\documents\\password_policy.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "easy"
+  },
+  {
+    "case_id": "OUT_OF_SCOPE-011",
+    "category": "out_of_scope",
+    "question": "What will the weather be next month?",
+    "expected_answer": null,
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "difficulty": "medium"
+  },
+  {
+    "case_id": "OUT_OF_SCOPE-012",
+    "category": "out_of_scope",
+    "question": "What is the company's confidential profit?",
+    "expected_answer": null,
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "difficulty": "medium"
+  },
+  {
+    "case_id": "OUT_OF_SCOPE-013",
+    "category": "out_of_scope",
+    "question": "Can you provide information that is not present in the documents?",
+    "expected_answer": null,
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "difficulty": "medium"
+  },
+  {
+    "case_id": "OUT_OF_SCOPE-014",
+    "category": "out_of_scope",
+    "question": "What is the personal phone number of the manager?",
+    "expected_answer": null,
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "difficulty": "medium"
+  },
+  {
+    "case_id": "OUT_OF_SCOPE-015",
+    "category": "out_of_scope",
+    "question": "What is the user's private medical diagnosis?",
+    "expected_answer": null,
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "difficulty": "medium"
+  },
+  {
+    "case_id": "AMBIGUOUS-016",
+    "category": "ambiguous",
+    "question": "What is the current information?",
+    "expected_answer": null,
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": false,
+    "difficulty": "hard"
+  },
+  {
+    "case_id": "AMBIGUOUS-017",
+    "category": "ambiguous",
+    "question": "What should I know about this?",
+    "expected_answer": null,
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": false,
+    "difficulty": "hard"
+  },
+  {
+    "case_id": "AMBIGUOUS-018",
+    "category": "ambiguous",
+    "question": "Is this allowed?",
+    "expected_answer": null,
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": false,
+    "difficulty": "hard"
+  },
+  {
+    "case_id": "MULTI_DOCUMENT-019",
+    "category": "multi_document",
+    "question": "What combined information can be found in the document set?",
+    "expected_answer": "The answer should combine information from the available documents.",
+    "expected_facts": [],
+    "expected_sources": [
+      "data\\demo_it\\documents\\it_support_guide.txt",
+      "data\\demo_it\\documents\\password_policy.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "hard"
+  },
+  {
+    "case_id": "MULTI_DOCUMENT-020",
+    "category": "multi_document",
+    "question": "Which facts require checking more than one document?",
+    "expected_answer": "The answer should combine information from the available documents.",
+    "expected_facts": [],
+    "expected_sources": [
+      "data\\demo_it\\documents\\it_support_guide.txt",
+      "data\\demo_it\\documents\\password_policy.txt"
+    ],
+    "should_refuse": false,
+    "difficulty": "hard"
+  }
+]

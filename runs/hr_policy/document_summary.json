@@ -1,0 +1,8 @@
+{
+  "total_chunks": 1,
+  "total_sources": 1,
+  "sources": [
+    "data\\demo_hr\\documents\\hr_policy.txt"
+  ],
+  "characters": 450
+}

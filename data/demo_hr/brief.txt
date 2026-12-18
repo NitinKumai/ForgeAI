@@ -1,0 +1,1 @@
+﻿I need an assistant that answers HR policy questions for shore staff using the company policy documents. It should explain leave eligibility and working hours in a clear professional tone and refuse questions not covered by the policies.

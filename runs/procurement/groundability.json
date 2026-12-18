@@ -1,0 +1,29 @@
+{
+  "is_groundable": true,
+  "supported_topics": [
+    "Spare parts",
+    "Parts catalogue",
+    "Pricing",
+    "Calculations"
+  ],
+  "unsupported_topics": [],
+  "evidence": {
+    "Spare parts": [
+      "data\\demo_procurement\\documents\\spares_catalogue.csv",
+      "data\\demo_procurement\\documents\\supplier_policy.txt"
+    ],
+    "Parts catalogue": [
+      "data\\demo_procurement\\documents\\spares_catalogue.csv",
+      "data\\demo_procurement\\documents\\supplier_policy.txt"
+    ],
+    "Pricing": [
+      "data\\demo_procurement\\documents\\spares_catalogue.csv",
+      "data\\demo_procurement\\documents\\supplier_policy.txt"
+    ],
+    "Calculations": [
+      "data\\demo_procurement\\documents\\spares_catalogue.csv",
+      "data\\demo_procurement\\documents\\supplier_policy.txt"
+    ]
+  },
+  "explanation": "All requested topics have supporting evidence in the provided documents."
+}

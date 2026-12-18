@@ -1,0 +1,25 @@
+{
+  "is_groundable": true,
+  "supported_topics": [
+    "Password reset",
+    "VPN access",
+    "Laptop support",
+    "IT helpdesk support"
+  ],
+  "unsupported_topics": [],
+  "evidence": {
+    "Password reset": [
+      "data\\demo_it\\documents\\password_policy.txt"
+    ],
+    "VPN access": [
+      "data\\demo_it\\documents\\it_support_guide.txt"
+    ],
+    "Laptop support": [
+      "data\\demo_it\\documents\\it_support_guide.txt"
+    ],
+    "IT helpdesk support": [
+      "data\\demo_it\\documents\\it_support_guide.txt"
+    ]
+  },
+  "explanation": "All requested topics have supporting evidence in the provided documents."
+}

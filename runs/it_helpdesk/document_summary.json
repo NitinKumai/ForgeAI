@@ -1,0 +1,9 @@
+{
+  "total_chunks": 2,
+  "total_sources": 2,
+  "sources": [
+    "data\\demo_it\\documents\\it_support_guide.txt",
+    "data\\demo_it\\documents\\password_policy.txt"
+  ],
+  "characters": 717
+}

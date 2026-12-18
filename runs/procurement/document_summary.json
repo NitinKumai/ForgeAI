@@ -1,0 +1,9 @@
+{
+  "total_chunks": 2,
+  "total_sources": 2,
+  "sources": [
+    "data\\demo_procurement\\documents\\spares_catalogue.csv",
+    "data\\demo_procurement\\documents\\supplier_policy.txt"
+  ],
+  "characters": 703
+}

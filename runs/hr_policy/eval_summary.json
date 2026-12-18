@@ -1,0 +1,10 @@
+{
+  "total_cases": 20,
+  "categories": {
+    "answerable": 10,
+    "out_of_scope": 5,
+    "ambiguous": 3,
+    "multi_document": 2
+  },
+  "minimum_requirement_met": true
+}

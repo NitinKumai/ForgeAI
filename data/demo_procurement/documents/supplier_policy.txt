@@ -1,0 +1,5 @@
+﻿Supplier Procurement Policy
+All spare-parts orders must include the part ID, required quantity, and delivery location.
+Orders above 1000 USD require procurement manager approval.
+Parts marked as out of stock cannot be ordered until inventory is replenished.
+The catalogue price is the current listed unit price and does not include delivery charges.

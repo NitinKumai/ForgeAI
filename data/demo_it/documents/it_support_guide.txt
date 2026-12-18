@@ -1,0 +1,5 @@
+﻿VPN and Laptop Support Guide
+Employees working remotely must connect to the university VPN before accessing internal systems.
+The VPN client is called CampusSecure VPN.
+For laptop hardware problems, employees should submit a support ticket with the asset number and a description of the issue.
+The IT Service Desk support hours are Monday to Friday, 08:00 to 18:00.

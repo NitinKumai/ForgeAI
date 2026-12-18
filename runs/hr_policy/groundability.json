@@ -1,0 +1,17 @@
+{
+  "is_groundable": true,
+  "supported_topics": [
+    "Leave policy",
+    "Working hours"
+  ],
+  "unsupported_topics": [],
+  "evidence": {
+    "Leave policy": [
+      "data\\demo_hr\\documents\\hr_policy.txt"
+    ],
+    "Working hours": [
+      "data\\demo_hr\\documents\\hr_policy.txt"
+    ]
+  },
+  "explanation": "All requested topics have supporting evidence in the provided documents."
+}

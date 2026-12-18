@@ -1,0 +1,1 @@
+﻿I need an IT helpdesk assistant for university employees. It should answer questions about password resets, VPN access, and laptop support using the IT support documents. It must provide clear steps, cite the relevant document, and refuse questions that are not covered by the support knowledge base.

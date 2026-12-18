@@ -1,0 +1,35 @@
+[
+  {
+    "iteration": 1,
+    "change_type": "citation_instruction",
+    "change_description": "Strengthened the source citation instruction.",
+    "reason": "Targeted fix selected from the observed failure categories.",
+    "failures_addressed": [
+      "prompt_defect"
+    ],
+    "score_before": 0.9,
+    "score_after": 0.9
+  },
+  {
+    "iteration": 2,
+    "change_type": "citation_instruction",
+    "change_description": "Strengthened the source citation instruction.",
+    "reason": "Targeted fix selected from the observed failure categories.",
+    "failures_addressed": [
+      "prompt_defect"
+    ],
+    "score_before": 0.9,
+    "score_after": 0.9
+  },
+  {
+    "iteration": 3,
+    "change_type": "citation_instruction",
+    "change_description": "Strengthened the source citation instruction.",
+    "reason": "Targeted fix selected from the observed failure categories.",
+    "failures_addressed": [
+      "prompt_defect"
+    ],
+    "score_before": 0.9,
+    "score_after": 0.9
+  }
+]

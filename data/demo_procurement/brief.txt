@@ -1,0 +1,1 @@
+﻿I need an assistant that helps procurement staff find ship spare parts, compare listed prices, and calculate order totals from the catalogue. It must cite the catalogue and refuse items not present in the documents.
